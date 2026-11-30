@@ -1,17 +1,21 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\rjazar\\source\\repos\\RahafJazar\\CSharp-Assignments\\assignments\\",
+  "WorkspaceRootPath": "C:\\Users\\User\\CSharp-Assignments\\assignments\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{0C34B85F-6AD9-467D-8329-0AD5818449F0}|session3task1\\session3task1.csproj|c:\\users\\rjazar\\source\\repos\\rahafjazar\\csharp-assignments\\assignments\\session3task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7D3875AB-F23B-415C-BDB9-BB9414B09FE8}|assignment3\\assignment3.csproj|c:\\users\\user\\csharp-assignments\\assignments\\assignment3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7D3875AB-F23B-415C-BDB9-BB9414B09FE8}|assignment3\\assignment3.csproj|solutionrelative:assignment3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0C34B85F-6AD9-467D-8329-0AD5818449F0}|session3task1\\session3task1.csproj|c:\\users\\user\\csharp-assignments\\assignments\\session3task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{0C34B85F-6AD9-467D-8329-0AD5818449F0}|session3task1\\session3task1.csproj|solutionrelative:session3task1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EE2906F3-113B-4589-822E-52F4E0D5EEE5}|assignment2\\assignment2.csproj|c:\\users\\rjazar\\source\\repos\\rahafjazar\\csharp-assignments\\assignments\\assignment2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{EE2906F3-113B-4589-822E-52F4E0D5EEE5}|assignment2\\assignment2.csproj|c:\\users\\user\\csharp-assignments\\assignments\\assignment2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{EE2906F3-113B-4589-822E-52F4E0D5EEE5}|assignment2\\assignment2.csproj|solutionrelative:assignment2\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{873F9BFE-967B-45DA-8BE9-BDBB87E548F0}|assignments\\assignments.csproj|c:\\users\\rjazar\\source\\repos\\rahafjazar\\csharp-assignments\\assignments\\assignments\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{873F9BFE-967B-45DA-8BE9-BDBB87E548F0}|assignments\\assignments.csproj|c:\\users\\user\\csharp-assignments\\assignments\\assignments\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{873F9BFE-967B-45DA-8BE9-BDBB87E548F0}|assignments\\assignments.csproj|solutionrelative:assignments\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
@@ -22,8 +26,12 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 4,
+          "SelectedChildIndex": 3,
           "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{131369f2-062d-44a2-8671-91ff31efb4f4}"
@@ -33,46 +41,50 @@
               "Name": "ST:2090367263:0:{81164725-9a96-4ece-a4cb-440d8fd285e5}"
             },
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
-            },
-            {
               "$type": "Document",
               "DocumentIndex": 0,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\rjazar\\source\\repos\\RahafJazar\\CSharp-Assignments\\assignments\\session3task1\\Program.cs",
-              "RelativeDocumentMoniker": "session3task1\\Program.cs",
-              "ToolTip": "C:\\Users\\rjazar\\source\\repos\\RahafJazar\\CSharp-Assignments\\assignments\\session3task1\\Program.cs",
-              "RelativeToolTip": "session3task1\\Program.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAA3wBAAAAA9AAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment3\\Program.cs",
+              "RelativeDocumentMoniker": "assignment3\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment3\\Program.cs",
+              "RelativeToolTip": "assignment3\\Program.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAgwE0AAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T11:34:42.107Z",
+              "WhenOpened": "2026-11-30T16:00:55.818Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\rjazar\\source\\repos\\RahafJazar\\CSharp-Assignments\\assignments\\assignment2\\Program.cs",
-              "RelativeDocumentMoniker": "assignment2\\Program.cs",
-              "ToolTip": "C:\\Users\\rjazar\\source\\repos\\RahafJazar\\CSharp-Assignments\\assignments\\assignment2\\Program.cs",
-              "RelativeToolTip": "assignment2\\Program.cs",
-              "ViewState": "AgIAAFAAAAAAAAAAAAAgwMYAAAAFAAAAAAAAAA==",
+              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\session3task1\\Program.cs",
+              "RelativeDocumentMoniker": "session3task1\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\session3task1\\Program.cs",
+              "RelativeToolTip": "session3task1\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-26T10:01:54.027Z",
+              "WhenOpened": "2026-11-26T11:34:42.107Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
               "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\rjazar\\source\\repos\\RahafJazar\\CSharp-Assignments\\assignments\\assignments\\Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment2\\Program.cs",
+              "RelativeDocumentMoniker": "assignment2\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment2\\Program.cs",
+              "RelativeToolTip": "assignment2\\Program.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAgwMYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T10:01:54.027Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignments\\Program.cs",
               "RelativeDocumentMoniker": "assignments\\Program.cs",
-              "ToolTip": "C:\\Users\\rjazar\\source\\repos\\RahafJazar\\CSharp-Assignments\\assignments\\assignments\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignments\\Program.cs",
               "RelativeToolTip": "assignments\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
