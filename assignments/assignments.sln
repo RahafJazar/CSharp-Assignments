@@ -17,7 +17,7 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "assignment4", "assignment4\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "session5Task2_GymManagementStudio", "session5Task2\session5Task2_GymManagementStudio.csproj", "{5C9BC74C-03CB-47B2-A8D3-9258434641DE}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "assignment5-SmartDeliveryManagementSystem", "assignment5-SmartDeliveryManagementSystem\assignment5-SmartDeliveryManagementSystem.csproj", "{FC94803A-AFD2-4222-9C79-8FAC9B0F8573}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "assignment5+6-SmartDeliveryManagementSystem", "assignment5-SmartDeliveryManagementSystem\assignment5+6-SmartDeliveryManagementSystem.csproj", "{FC94803A-AFD2-4222-9C79-8FAC9B0F8573}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution

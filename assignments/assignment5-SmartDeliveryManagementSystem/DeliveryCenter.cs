@@ -6,8 +6,16 @@ namespace assignment5_SmartDeliveryManagementSystem
 {
     internal class DeliveryCenter
     {
-        private Shipment[] shipment = new Shipment[10];
+        public string centerName;
+        private Shipment[] shipment = new Shipment[20];
 
+
+
+        public  Shipment this[int index]
+        {
+            get => Shipment[index];
+            set => Shipment[index] = value;
+        }
 
     }
 }

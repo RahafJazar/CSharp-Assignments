@@ -82,7 +82,7 @@ namespace assignment5_SmartDeliveryManagementSystem
 		//Read/Write
 		public DeliveryAddress Destination { get; set; }
 		//Computed Property
-		public decimal EstimatedCost
+		public virtual decimal EstimatedCost
 		{
 			get => DeliveryFee + ((decimal)Weight * 5);
 		}

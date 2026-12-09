@@ -4,6 +4,9 @@
     {
         static void Main(string[] args)
         {
+
+
+            Console.WriteLine("\nAssignment5");
             Console.WriteLine("\nPart1-01");
             #region Part-1: Q01
             //a) DeliveryAddress is struct , so it is  value type ->  it will not  modified because it take a copy of it 
@@ -38,6 +41,58 @@
 
             Shipment shipment = new Shipment("RT04", "Ship0", 45, 2, new DeliveryAddress("Amman", "Swelih", 45));
             shipment.PrintShipment();
+            #endregion
+
+
+
+            Console.WriteLine("*****************************************************************");
+            Console.WriteLine("\nAssignment6");
+            Console.WriteLine("\nPart1-01");
+            #region   Q01
+
+            // -------------a--------------------
+            Console.WriteLine("\na) :");
+            Console.WriteLine("""
+                 1-class is a reference type that take a reference copy when you assign to variable , so when variable assign to this class , and try to change the variable fields , the class fields also changes .
+                    class default access modifier is internal , and it's fields access modifiers are private => but you can  it's fields  by any access modifiers
+                   class don't have parameterless Constructor when you overload a constructor
+
+                2-struct is a value type that take a   copy when you assign to variable , so when variable assign to this struct , and try to change the variable fields , the class fields doesn't change .
+                   struct default access modifier is internal , and it's fields access modifiers are private => but you can  it's fields  by any access modifiers (except protected, private protected , internal protected) because struct doesn't inherit 
+                   struct have parameterless Constructor even if   you overload a constructor
+
+                """);
+
+
+
+
+            // -------------b--------------------
+            Console.WriteLine("\nb) :");
+            Console.WriteLine("""
+                   because class can inherit but struct cann't . 
+
+                """);
+            #endregion
+            Console.WriteLine("\nPart1-02");
+            #region   Q02
+
+            // -------------a--------------------
+            Console.WriteLine("\na) :");
+            Console.WriteLine("""  The Parent class is : Shipment    """); 
+
+            // -------------b--------------------
+            Console.WriteLine("\nb) :");
+            Console.WriteLine("""  The Child class is : ExpressShipment    """);
+            // -------------c--------------------
+            Console.WriteLine("\nc) :");
+            Console.WriteLine("""  The Member inherited is : TrackingCode    """);
+            // -------------D--------------------
+            Console.WriteLine("\nD) :");
+            Console.WriteLine("""
+                  To achieve two principles of solid principles : Single Responsiblity / Liskov Substitution  
+                  => one type contains (common fields & events )  and create classes inherited from this type which have a  ( is a ) with it  .
+                  => For more clean code also and decrease the duplicate coded which do same logic 
+                """);
             #endregion
         }
     }
