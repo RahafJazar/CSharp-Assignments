@@ -139,12 +139,12 @@ namespace assignment5_SmartDeliveryManagementSystem
 		}
         public void PrintShipment()
         {
-            Console.WriteLine("========== Shipment Details ==========");
+            Console.WriteLine($"========== {this.GetType().Name} Details ==========");
             Console.WriteLine($"Tracking Code  : {TrackingCode}");
             Console.WriteLine($"Description    : {Description}");
             Console.WriteLine($"Weight         : {Weight}");
-            Console.WriteLine($"Delivery Fee   : {DeliveryFee}");
-            Console.WriteLine($"Estimated Cost : {EstimatedCost}");
+            Console.WriteLine($"Delivery Fee   : {DeliveryFee} EGP"  );
+            Console.WriteLine($"Estimated Cost : {EstimatedCost}  EGP");
             Console.WriteLine($"Destination    : {Destination.GetFullAddress()}");
             Console.WriteLine("=======================================");
         }
