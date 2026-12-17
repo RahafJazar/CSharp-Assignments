@@ -59,5 +59,12 @@ namespace assignment5_SmartDeliveryManagementSystem.Shipments
             CustomsFee = customsFee;
 
         }
+
+        public override void PrintShipment()
+        {
+            base.PrintShipment();
+            Console.WriteLine($"Destination Country   : {DestinationCountry} ");
+            Console.WriteLine($"CustomsFee   : {CustomsFee} ");
+        }
     }
 }

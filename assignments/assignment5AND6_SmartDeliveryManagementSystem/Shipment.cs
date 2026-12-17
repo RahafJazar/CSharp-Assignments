@@ -13,9 +13,12 @@ namespace assignment5_SmartDeliveryManagementSystem
 	    private decimal  deliveryFee;
 	    private DeliveryAddress  destination;
 
-		//2.Public Parameters 
 
-		//Read-only from outside 
+ 
+
+        //2.Public Parameters 
+
+        //Read-only from outside 
         public string TrackingCode
 		{
 			get { return trackingCode; }
@@ -63,6 +66,16 @@ namespace assignment5_SmartDeliveryManagementSystem
 				
             }
 			
+		}
+
+		//overloading
+		public void UpdateWeight(double weight)
+		{
+			Weight = weight;
+		}
+		public void UpdateWeight(double weight ,double extraPacking)
+		{
+			Weight = weight+ extraPacking;
 		}
         //Read-only from outside 
         public decimal DeliveryFee
@@ -137,7 +150,7 @@ namespace assignment5_SmartDeliveryManagementSystem
 				DeliveryFee = newFee;
 			}
 		}
-        public void PrintShipment()
+        public virtual void PrintShipment()
         {
             Console.WriteLine($"========== {this.GetType().Name} Details ==========");
             Console.WriteLine($"Tracking Code  : {TrackingCode}");
