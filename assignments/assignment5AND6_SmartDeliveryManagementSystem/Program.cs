@@ -1,7 +1,5 @@
 ﻿using assignment5_SmartDeliveryManagementSystem.Shipments;
 using System.Data;
-using System.Globalization;
-using System.Runtime.InteropServices;
 
 namespace assignment5_SmartDeliveryManagementSystem
 {
@@ -9,388 +7,625 @@ namespace assignment5_SmartDeliveryManagementSystem
     {
         static void Main(string[] args)
         {
+            bool exit = false;
 
-
-            Console.WriteLine("\nAssignment5");
-            Console.WriteLine("\nPart1-01");
-            #region Part-1: Q01
-            //a) DeliveryAddress is struct , so it is  value type ->  it will not  modified because it take a copy of it 
-            //b) Customer is class  , so it is  reference type ->  it will  modified because it take a  reference of it 
-
-            #endregion
-            Console.WriteLine("\nPart1-02");
-            #region Part-1: Q02
-            //a) 1-Public fields must be private and must be properties not fields , 2-Here no validation was handled so anyone can directly change on value of the fields like DeliveryFee or Weight , 
-            //b) private fields and public properties  -> public proprties you can get or set it depend on validation , and the propety modify on the  private field , we can only create a public property(auto-implemented property ) and the compiler will create a field in the IL.  
-
-            #endregion
-
-
-            Console.WriteLine("\nPart2-01");
-            #region Part-2: Q01
-
-            DeliveryAddress deliveryAddress1 = new DeliveryAddress("Amman", "Marka", 5);
-            DeliveryAddress deliveryAddress2 = new DeliveryAddress("Aqaba", "sharm", 6);
-            Console.WriteLine("DeliverAddress1 :" + deliveryAddress1.GetFullAddress());
-            Console.WriteLine("DeliverAddress2 :" + deliveryAddress2.GetFullAddress());
-            deliveryAddress2 = deliveryAddress1;
-            Console.WriteLine("DeliverAddress1 :" + deliveryAddress1.GetFullAddress());
-            Console.WriteLine("DeliverAddress2 :" + deliveryAddress2.GetFullAddress());
-            deliveryAddress1.Street = "Tabrbour";
-            Console.WriteLine("DeliverAddress1 :" + deliveryAddress1.GetFullAddress());
-            Console.WriteLine("DeliverAddress2 :" + deliveryAddress2.GetFullAddress());
-            #endregion
-
-            Console.WriteLine("\nPart2-02");
-            #region Part-2: Q02
-
-            Shipment shipment = new Shipment("RT04", "Ship0", 45, 2, new DeliveryAddress("Amman", "Swelih", 45));
-            shipment.PrintShipment();
-            #endregion
-
-            
-            Console.WriteLine("\n************************Part2-06**********************************");
-           #region Part-2: Q06
-            DeliveryCenter center = new DeliveryCenter();
-            Console.WriteLine("\n------Determine Size Of Shipments  -----");
-          
-            bool IsSizeOfShipmentTrue;
-            int size;
-            do
+            while (!exit)
             {
-                Console.Write($"Enter Shipment Size: ");
-                string ShipmentSizeInp = Console.ReadLine() ?? "";
-                IsSizeOfShipmentTrue = int.TryParse(ShipmentSizeInp, out   size)
-                                       && size <= 20 
-                                       && size > 0;
-                if (!IsSizeOfShipmentTrue)
+                Console.WriteLine("\n========== Assignments Menu ==========");
+                Console.WriteLine("1- Run Assignment 5");
+                Console.WriteLine("2- Run Assignment 6");
+                Console.WriteLine("3- Run Assignment 7");
+                Console.WriteLine("0- Exit");
+                Console.Write("Choose an option: ");
+
+                string choice = Console.ReadLine() ?? "";
+
+                switch (choice)
                 {
-                    Console.WriteLine("Invalid Input! Please enter a number between 1 and 20.");
+                    case "1":
+                        RunAssignment5();
+                        break;
+
+                    case "2":
+                        RunAssignment6();
+                        break;
+                    case "3":
+                        RunAssignment7();
+                        break;
+
+                    case "0":
+                        exit = true;
+                        Console.WriteLine("Goodbye!");
+                        break;
+
+                    default:
+                        Console.WriteLine("Invalid choice. Please choose 1, 2, or 0.");
+                        break;
                 }
+            }
+        }
 
-            } while (!IsSizeOfShipmentTrue);
-          
-         
+        // ======================== ASSIGNMENT 5 ========================
 
+        static void RunAssignment5()
+        {
+            Console.WriteLine("\n========== Assignment 5 ==========");
 
+            // Part 1 - Q01
+            Console.WriteLine("\nPart 1 - Q01");
+            // a) DeliveryAddress is a struct, so it is a value type.
+            //    Assigning it to another variable copies its value.
+            // b) Customer is a class, so it is a reference type.
+            //    Assigning it to another variable copies the reference.
 
+            // Part 1 - Q02
+            Console.WriteLine("\nPart 1 - Q02");
+            // a) Public fields allow direct changes without validation.
+            // b) Private fields with public properties provide controlled access.
+            //    Properties can apply validation before changing the field.
 
-            //a,b,c
-     Console.WriteLine("\n((((part2-06-a-b-c))))");
-            string trackingCode; 
-            for ( int i =0;i < size; i++)
+            // Part 2 - Q01
+            Console.WriteLine("\nPart 2 - Q01");
+
+            DeliveryAddress deliveryAddress1 =
+                new DeliveryAddress("Amman", "Marka", 5);
+
+            DeliveryAddress deliveryAddress2 =
+                new DeliveryAddress("Aqaba", "Sharm", 6);
+
+            Console.WriteLine("DeliveryAddress1: " + deliveryAddress1.GetFullAddress());
+            Console.WriteLine("DeliveryAddress2: " + deliveryAddress2.GetFullAddress());
+
+            deliveryAddress2 = deliveryAddress1;
+
+            Console.WriteLine("\nAfter assigning deliveryAddress1 to deliveryAddress2:");
+            Console.WriteLine("DeliveryAddress1: " + deliveryAddress1.GetFullAddress());
+            Console.WriteLine("DeliveryAddress2: " + deliveryAddress2.GetFullAddress());
+
+            deliveryAddress1.Street = "Tabrbour";
+
+            Console.WriteLine("\nAfter changing deliveryAddress1.Street:");
+            Console.WriteLine("DeliveryAddress1: " + deliveryAddress1.GetFullAddress());
+            Console.WriteLine("DeliveryAddress2: " + deliveryAddress2.GetFullAddress());
+
+            // Part 2 - Q02
+            Console.WriteLine("\nPart 2 - Q02");
+
+            Shipment shipment = new Shipment(
+                "RT04",
+                "Ship0",
+                45,
+                2,
+                new DeliveryAddress("Amman", "Swelih", 45));
+
+            shipment.PrintShipment();
+
+            // Part 2 - Q06
+            RunAssignment5ShipmentManagement();
+        }
+
+        static void RunAssignment5ShipmentManagement()
+        {
+            Console.WriteLine("\n========== Assignment 5 - Part 2 Q06 ==========");
+
+            DeliveryCenter center = new DeliveryCenter();
+
+            int size = ReadShipmentCount();
+
+            // a, b, c - Create and add shipments
+            for (int i = 0; i < size; i++)
             {
-               
-                Console.WriteLine($"**************Enter Shipment{i+1} Data**************** ");
-                Console.Write($"1)Tracking Code :   " );
-                trackingCode = Console.ReadLine() ?? ""; 
-                Console.Write($"2)Description  : " );
-                 string decription = Console.ReadLine() ?? "";
-               
-                bool isWeight;
-                double weightresult;
-               do {
-                    Console.Write($"3)Weight : ");
-                    string weightInp = Console.ReadLine() ?? "";
-                    isWeight = double.TryParse(weightInp, out   weightresult) && weightresult > 0;
-                    if (!isWeight)
-                    {
-                        Console.WriteLine("Wrong Weight , enter valid weight");
-                    }
+                Console.WriteLine($"\n************** Enter Shipment {i + 1} Data **************");
 
-                } while (!isWeight);
-                
-                
-               
+                Console.Write("1) Tracking Code: ");
+                string trackingCode = Console.ReadLine() ?? "";
 
-                bool isDelivery;
-                decimal deliveryresult;
+                Console.Write("2) Description: ");
+                string description = Console.ReadLine() ?? "";
+
+                double weight;
+                bool isWeightValid;
+
                 do
                 {
-                    Console.Write($"4)DeliverFee : ");
-                    string deliveryInp = Console.ReadLine() ?? "";
-                    isDelivery = decimal.TryParse(deliveryInp, out deliveryresult) && deliveryresult > 0;
-                    if (!isDelivery)
-                    {
-                        Console.WriteLine("Wrong Weight , enter valide weight");
-                    }
+                    Console.Write("3) Weight: ");
+                    string weightInput = Console.ReadLine() ?? "";
 
-                } while (!isWeight);
+                    isWeightValid =
+                        double.TryParse(weightInput, out weight) && weight > 0;
 
-                
-                Console.Write($"5)City  : ");
-               string city= Console.ReadLine() ?? "";
-                Console.Write($"6)Street  : ");
-               string street= Console.ReadLine() ?? "";
-                Console.Write($"7)Building Number  : ");
-                bool isTrueBuildNo = int.TryParse(Console.ReadLine(), out int buildingNO);
-                DeliveryAddress destination;
-                if (isTrueBuildNo)
+                    if (!isWeightValid)
+                        Console.WriteLine("Invalid weight. Please enter a number greater than zero.");
+
+                } while (!isWeightValid);
+
+                decimal deliveryFee;
+                bool isDeliveryFeeValid;
+
+                do
                 {
-                   destination = new DeliveryAddress(city, street, buildingNO);
-                    Shipment sh = new Shipment(trackingCode, decription, weightresult, deliveryresult, destination);
+                    Console.Write("4) Delivery Fee: ");
+                    string deliveryInput = Console.ReadLine() ?? "";
 
-                    //add Shimpent to Center
-                    center.AddShipment(sh);
-                }
+                    isDeliveryFeeValid =
+                        decimal.TryParse(deliveryInput, out deliveryFee) && deliveryFee > 0;
 
-     
+                    if (!isDeliveryFeeValid)
+                        Console.WriteLine("Invalid delivery fee. Please enter a number greater than zero.");
+
+                } while (!isDeliveryFeeValid);
+
+                Console.Write("5) City: ");
+                string city = Console.ReadLine() ?? "";
+
+                Console.Write("6) Street: ");
+                string street = Console.ReadLine() ?? "";
+
+                int buildingNumber;
+                bool isBuildingNumberValid;
+
+                do
+                {
+                    Console.Write("7) Building Number: ");
+                    isBuildingNumberValid =
+                        int.TryParse(Console.ReadLine(), out buildingNumber) && buildingNumber > 0;
+
+                    if (!isBuildingNumberValid)
+                        Console.WriteLine("Invalid building number. Please enter a positive integer.");
+
+                } while (!isBuildingNumberValid);
+
+                DeliveryAddress destination =
+                    new DeliveryAddress(city, street, buildingNumber);
+
+                Shipment newShipment = new Shipment(
+                    trackingCode,
+                    description,
+                    weight,
+                    deliveryFee,
+                    destination);
+
+                center.AddShipment(newShipment);
             }
 
-            //d
-            Console.WriteLine("\n((((part2-06-d))))");
+            // d - Print all shipments
+            Console.WriteLine("\nAll Shipments:");
             center.PrintAllShipments();
 
-            //e,f,g
-            Console.WriteLine("\n((((part2-06-e-f-g))))");
-            Console.WriteLine("\n\n-----Search On Shipment By Tracking Code -----");
-            Console.Write("Enter Tracking Code to search :");
-            trackingCode = Console.ReadLine() ?? "";
-           if(center[trackingCode] !=null)
+            // e, f, g - Search by tracking code
+            Console.WriteLine("\nSearch Shipment By Tracking Code");
+            Console.Write("Enter Tracking Code: ");
+            string searchTrackingCode = Console.ReadLine() ?? "";
+
+            Shipment foundShipment = center[searchTrackingCode];
+
+            if (foundShipment != null)
             {
-                Console.WriteLine($"Found  :{center[trackingCode].TrackingCode+ '-'+ center[trackingCode].Description} ");
+                Console.WriteLine(
+                    $"Found: {foundShipment.TrackingCode} - {foundShipment.Description}");
             }
             else
             {
-                Console.WriteLine($"Shipment Not Found ");
+                Console.WriteLine("Shipment Not Found.");
             }
 
+            // h - Demonstrate struct value-type behavior
+            Console.WriteLine("\nDemonstrating DeliveryAddress Struct Copy:");
 
+            DeliveryAddress dv1 =
+                new DeliveryAddress("Amman", "Marka", 45);
 
-            //h
-            Console.WriteLine("\n((((part2-06-h))))");
-            //Struct is value type -> it take a copy when you assign to variable , so any change will no affect 
-            DeliveryAddress dv1 = new DeliveryAddress("Amman", "Marka", 45);
-            DeliveryAddress dv2 = new DeliveryAddress("Irbid", "Harta", 22);
-            Console.WriteLine($""" 
-                Before Copy is :
-                 dv1 : {dv1.GetFullAddress()},
-                 dv2:{dv2.GetFullAddress()}
+            DeliveryAddress dv2 =
+                new DeliveryAddress("Irbid", "Harta", 22);
+
+            Console.WriteLine($"""
+                Before Copy:
+                dv1: {dv1.GetFullAddress()}
+                dv2: {dv2.GetFullAddress()}
                 """);
+
             dv2 = dv1;
             dv2.City = "Aqaba";
 
-            Console.WriteLine($""" 
-                After Copy is :
-                 dv1 : {dv1.GetFullAddress()},
-                 dv2:{dv2.GetFullAddress()}
-                """); 
-            #endregion
+            Console.WriteLine($"""
+                After Copy and changing dv2.City:
+                dv1: {dv1.GetFullAddress()}
+                dv2: {dv2.GetFullAddress()}
+                """);
+        }
 
+        // ======================== ASSIGNMENT 6 ========================
 
+        static void RunAssignment6()
+        {
+            Console.WriteLine("\n========== Assignment 6 ==========");
 
-            Console.WriteLine("*****************************************************************");
-            Console.WriteLine("\n\nAssignment6");
-            Console.WriteLine("\nPart1-01");
-            #region   Q01
-            
-            // -------------a--------------------
-            Console.WriteLine("\na) :");
+            // Part 1 - Q01
+            Console.WriteLine("\nPart 1 - Q01");
+
             Console.WriteLine("""
-                 1-class is a reference type that take a reference copy when you assign to variable , so when variable assign to this class , and try to change the variable fields , the class fields also changes .
-                    class default access modifier is internal , and it's fields access modifiers are private => but you can  it's fields  by any access modifiers
-                   class don't have parameterless Constructor when you overload a constructor
+                1- Class is a reference type. Assigning an object to another variable
+                   copies the reference, so both variables refer to the same object.
+                   A class's default access modifier is internal, and class fields
+                   are private by default.
+                   If you declare a constructor, the compiler does not provide
+                   the default parameterless constructor automatically.
 
-                2-struct is a value type that take a   copy when you assign to variable , so when variable assign to this struct , and try to change the variable fields , the class fields doesn't change .
-                   struct default access modifier is internal , and it's fields access modifiers are private => but you can  it's fields  by any access modifiers (except protected, private protected , internal protected) because struct doesn't inherit 
-                   struct have parameterless Constructor even if   you overload a constructor
-
+                2- Struct is a value type. Assigning it to another variable copies
+                   its value, so changing the copy does not change the original.
+                   A struct's default access modifier is internal, and its fields
+                   are private by default.
+                   Structs cannot inherit from another class or struct.
                 """);
 
+            Console.WriteLine("\nb) A class can inherit from another class, but a struct cannot.");
 
+            // Part 1 - Q02
+            Console.WriteLine("\nPart 1 - Q02");
 
+            Console.WriteLine("a) The Parent class is: Shipment");
+            Console.WriteLine("b) The Child class is: ExpressShipment");
+            Console.WriteLine("c) An inherited member is: TrackingCode");
 
-            // -------------b--------------------
-            Console.WriteLine("\nb) :");
             Console.WriteLine("""
-                   because class can inherit but struct cann't . 
-
+                d) Inheritance allows common data and behavior to be placed
+                   in a base class, while derived classes add or customize
+                   their own behavior. This reduces code duplication and
+                   supports code reuse and polymorphism.
                 """);
-            #endregion
-            Console.WriteLine("\nPart1-02");
-            #region   Q02
 
-            // -------------a--------------------
-            
-            Console.WriteLine("""a):  The Parent class is : Shipment """); 
+            // Part 2 - Q04
+            Console.WriteLine("\nPart 2 - Q04");
 
-            // -------------b--------------------
-          
-            Console.WriteLine("""b): The Child class is : ExpressShipment    """);
-            // -------------c--------------------
-         
-            Console.WriteLine("""c): The Member inherited is : TrackingCode    """);
-            // -------------D--------------------
-            Console.WriteLine("\nD):");
             Console.WriteLine("""
-                  To achieve two principles of solid principles : Single Responsiblity / Liskov Substitution  
-                  => one type contains (common fields & events )  and create classes inherited from this type which have a  ( is a ) with it  .
-                  => For more clean code also and decrease the duplicate coded which do same logic 
+                Inheritance is applied here:
+                - Shipment is the parent class.
+                - ExpressShipment, StandardShipment, and InternationalShipment
+                  inherit from Shipment.
                 """);
-            #endregion
-            Console.WriteLine("\nPart2-04");
-            #region   Q04 
-            Console.WriteLine("""
-                 We applied Ineritance here
-                 -Shipment class is the parent class 
-                 -ExpressShipment ,StandardShipment ,InternationalShipment  clasess  inherits fields and mehods from the parent class (Shipment)
-                 """);
-            #endregion
-            Console.WriteLine("\nPart2-05");
-            #region   Q05
-            DeliveryCenter center_assignment6 = new DeliveryCenter();
-            Console.Write("Enter Delivery Center :");
-            string center_ = Console.ReadLine();
-            center_assignment6.centerName = center_;
+
+            // Part 2 - Q05
+            RunAssignment6ShipmentManagement();
+        }
+
+        static void RunAssignment6ShipmentManagement()
+        {
+            Console.WriteLine("\n========== Assignment 6 - Part 2 Q05 ==========");
+
+            DeliveryCenter center = new DeliveryCenter();
+
+            Console.Write("Enter Delivery Center Name: ");
+            center.centerName = Console.ReadLine() ?? "";
+
+            // Read a separate count for Assignment 6.
+            // Do not reuse Assignment 5's size variable.
+            int size = ReadShipmentCount();
+
             for (int i = 0; i < size; i++)
             {
+                Console.WriteLine($"\n************** Enter Shipment {i + 1} Data **************");
                 Console.WriteLine("Choose Shipment Type:");
                 Console.WriteLine("1- Express Shipment");
                 Console.WriteLine("2- Standard Shipment");
                 Console.WriteLine("3- International Shipment");
 
-                string choice = Console.ReadLine() ?? "";
-
-                Console.WriteLine($"**************Enter Shipment Data**************** ");
-                Console.Write($"1)Tracking Code :   ");
-                string  trackingCode6 = Console.ReadLine() ?? "";
-                Console.Write($"2)Description  : ");
-                string decription = Console.ReadLine() ?? "";
-
-                bool isWeight;
-                double weightresult;
+                string choice;
                 do
                 {
-                    Console.Write($"3)Weight : ");
-                    string weightInp = Console.ReadLine() ?? "";
-                    isWeight = double.TryParse(weightInp, out weightresult) && weightresult > 0;
-                    if (!isWeight)
-                    {
-                        Console.BackgroundColor = ConsoleColor.DarkRed;
-                        Console.WriteLine("Wrong Weight , enter valid weight");
-                        Console.BackgroundColor = ConsoleColor.Black;
-                    }
+                    Console.Write("Your choice: ");
+                    choice = Console.ReadLine() ?? "";
 
-                } while (!isWeight);
+                    if (choice != "1" && choice != "2" && choice != "3")
+                        Console.WriteLine("Invalid choice. Please enter 1, 2, or 3.");
 
+                } while (choice != "1" && choice != "2" && choice != "3");
 
+                Console.Write("1) Tracking Code: ");
+                string trackingCode = Console.ReadLine() ?? "";
 
+                Console.Write("2) Description: ");
+                string description = Console.ReadLine() ?? "";
 
-                bool isDelivery;
-                decimal deliveryresult;
+                double weight;
+                bool isWeightValid;
+
                 do
                 {
-                    Console.Write($"4)DeliverFee : ");
-                    string deliveryInp = Console.ReadLine() ?? "";
-                    isDelivery = decimal.TryParse(deliveryInp, out deliveryresult) && deliveryresult > 0;
-                    if (!isDelivery)
-                    {
-                        Console.BackgroundColor = ConsoleColor.DarkRed;
-                        Console.WriteLine("Wrong Delivery Fee , enter valid Delivery Fee");
-                        Console.BackgroundColor = ConsoleColor.Black;
-                    }
+                    Console.Write("3) Weight: ");
+                    string weightInput = Console.ReadLine() ?? "";
 
-                } while (!isDelivery);
+                    isWeightValid =
+                        double.TryParse(weightInput, out weight) && weight > 0;
 
+                    if (!isWeightValid)
+                        Console.WriteLine("Invalid weight. Please enter a number greater than zero.");
 
-                Console.Write($"5)City  : ");
+                } while (!isWeightValid);
+
+                decimal deliveryFee;
+                bool isDeliveryFeeValid;
+
+                do
+                {
+                    Console.Write("4) Delivery Fee: ");
+                    string deliveryInput = Console.ReadLine() ?? "";
+
+                    isDeliveryFeeValid =
+                        decimal.TryParse(deliveryInput, out deliveryFee) && deliveryFee > 0;
+
+                    if (!isDeliveryFeeValid)
+                        Console.WriteLine("Invalid delivery fee. Please enter a number greater than zero.");
+
+                } while (!isDeliveryFeeValid);
+
+                Console.Write("5) City: ");
                 string city = Console.ReadLine() ?? "";
-                Console.Write($"6)Street  : ");
+
+                Console.Write("6) Street: ");
                 string street = Console.ReadLine() ?? "";
-                Console.Write($"7)Building Number  : ");
-                bool isTrueBuildNo = int.TryParse(Console.ReadLine(), out int buildingNO);
-                DeliveryAddress destination;
-                if (isTrueBuildNo)
+
+                int buildingNumber;
+                bool isBuildingNumberValid;
+
+                do
                 {
-                    destination = new DeliveryAddress(city, street, buildingNO);
-                    Shipment sh;
-                    switch (choice)
-                    {
-                        case "1":
-                            decimal extrafeeRes;
-                            bool isExtraFee;
-                            do
-                            {
-                                Console.Write($"8)ExtraFee : ");
-                                string extrafeeInp = Console.ReadLine() ?? "";
-                                isExtraFee= decimal.TryParse(extrafeeInp, out extrafeeRes) && extrafeeRes > 0;
-                                if (!isExtraFee)
-                                {
-                                    Console.WriteLine("Wrong Extra Fee , enter valid  Extra Fee");
-                                }
+                    Console.Write("7) Building Number: ");
+                    isBuildingNumberValid =
+                        int.TryParse(Console.ReadLine(), out buildingNumber) && buildingNumber > 0;
 
-                            } while (!isExtraFee);
-                            sh = new ExpressShipment(trackingCode6, decription, weightresult, deliveryresult, destination,extrafeeRes);
-                            break;
-                        case "2":
-                            sh = new StandardShipment(trackingCode6, decription, weightresult, deliveryresult, destination);
-                            break;
-                        case "3":
-                            decimal customfeeRes;
-                            bool isCustomFee;
-                            do
-                            {
-                                Console.Write($"8)CustomFee : ");
-                                string customafeeInp = Console.ReadLine() ?? "";
-                                isCustomFee = decimal.TryParse(customafeeInp, out customfeeRes) && customfeeRes > 0;
-                                if (!isCustomFee)
-                                {
-                                    Console.WriteLine("Wrong Custom Fee , enter valid Custom Fee");
-                                }
+                    if (!isBuildingNumberValid)
+                        Console.WriteLine("Invalid building number. Please enter a positive integer.");
 
-                            } while (!isCustomFee);
-                            Console.Write($"9)Destination Country  : ");
-                            string destinationCountry = Console.ReadLine() ?? "";
-                            sh = new InternationalShipment(trackingCode6, decription, weightresult, deliveryresult, destination ,customfeeRes , destinationCountry);
-                            break;
-                        default:
-                            sh = new Shipment(trackingCode6, decription, weightresult, deliveryresult, destination);
-                            break;
-                    }
-                    //add Shimpent to Center
-                    center_assignment6.AddShipment(sh);
+                } while (!isBuildingNumberValid);
 
+                DeliveryAddress destination =
+                    new DeliveryAddress(city, street, buildingNumber);
 
-              
+                Shipment newShipment;
 
+                switch (choice)
+                {
+                    case "1":
+                        decimal extraFee;
+                        bool isExtraFeeValid;
 
+                        do
+                        {
+                            Console.Write("8) Extra Fee: ");
+                            string extraFeeInput = Console.ReadLine() ?? "";
+
+                            isExtraFeeValid =
+                                decimal.TryParse(extraFeeInput, out extraFee) && extraFee > 0;
+
+                            if (!isExtraFeeValid)
+                                Console.WriteLine("Invalid extra fee. Please enter a number greater than zero.");
+
+                        } while (!isExtraFeeValid);
+
+                        newShipment = new ExpressShipment(
+                            trackingCode,
+                            description,
+                            weight,
+                            deliveryFee,
+                            destination,
+                            extraFee);
+                        break;
+
+                    case "2":
+                        newShipment = new StandardShipment(
+                            trackingCode,
+                            description,
+                            weight,
+                            deliveryFee,
+                            destination);
+                        break;
+
+                    case "3":
+                        decimal customsFee;
+                        bool isCustomsFeeValid;
+
+                        do
+                        {
+                            Console.Write("8) Customs Fee: ");
+                            string customsFeeInput = Console.ReadLine() ?? "";
+
+                            isCustomsFeeValid =
+                                decimal.TryParse(customsFeeInput, out customsFee) && customsFee > 0;
+
+                            if (!isCustomsFeeValid)
+                                Console.WriteLine("Invalid customs fee. Please enter a number greater than zero.");
+
+                        } while (!isCustomsFeeValid);
+
+                        Console.Write("9) Destination Country: ");
+                        string destinationCountry = Console.ReadLine() ?? "";
+
+                        newShipment = new InternationalShipment(
+                            trackingCode,
+                            description,
+                            weight,
+                            deliveryFee,
+                            destination,
+                            customsFee,
+                            destinationCountry);
+                        break;
+
+                    default:
+                        // This case should not be reached because choice is validated above.
+                        continue;
                 }
 
-
+                center.AddShipment(newShipment);
             }
-            //8.print all shipments 
+
+            // Print all shipments
             Console.ForegroundColor = ConsoleColor.DarkMagenta;
-            Console.Write("\n=============================================================\n");
+            Console.WriteLine("\n=============================================================");
             Console.ForegroundColor = ConsoleColor.White;
-            Console.Write("Delivery ");
+
+            Console.Write("Delivery Center: ");
             Console.ForegroundColor = ConsoleColor.DarkYellow;
-            Console.Write("Center  ");
-            Console.ForegroundColor = ConsoleColor.White;
-            Console.Write($": {center_assignment6.centerName}  ");
-            Console.ForegroundColor = ConsoleColor.DarkMagenta;
-            Console.Write("\n=============================================================\n");
-            Console.ForegroundColor = ConsoleColor.White;
-            center_assignment6.PrintAllShipments();
-            Console.Write("\n=============================================================\n");
-            Console.Write("\n=============================================================\n");
-            Console.WriteLine($":  Enter Tracking Code To remove  ");
-            string trackRemove = Console.ReadLine() ?? "";
-            bool isRemovedShipment = center_assignment6.RemoveShipment(trackRemove);
-            if (isRemovedShipment)
-            {
-                Console.WriteLine("Shipment Removed Successfully ");
-            }
+            Console.WriteLine(center.centerName);
 
-            //9.print remaining shipments 
             Console.ForegroundColor = ConsoleColor.DarkMagenta;
-            Console.Write("\n=============================================================\n");
+            Console.WriteLine("=============================================================");
+            Console.ForegroundColor = ConsoleColor.White;
+
+            center.PrintAllShipments();
+
+            // Remove a shipment
+            Console.Write("\nEnter Tracking Code to remove: ");
+            string trackingCodeToRemove = Console.ReadLine() ?? "";
+
+            bool isRemoved = center.RemoveShipment(trackingCodeToRemove);
+
+            if (isRemoved)
+                Console.WriteLine("Shipment Removed Successfully.");
+            else
+                Console.WriteLine("Shipment Not Found. Nothing was removed.");
+
+            // Print remaining shipments
+            Console.ForegroundColor = ConsoleColor.DarkMagenta;
+            Console.WriteLine("\n=============================================================");
             Console.ForegroundColor = ConsoleColor.White;
             Console.WriteLine("Remaining Shipments");
             Console.ForegroundColor = ConsoleColor.DarkMagenta;
-            Console.Write("\n=============================================================\n");
+            Console.WriteLine("=============================================================");
             Console.ForegroundColor = ConsoleColor.White;
-            center_assignment6.PrintAllShipments();
-            #endregion
+
+            center.PrintAllShipments();
+
+            Console.ResetColor();
+        }
+
+        // Shared input helper. Each assignment calls it separately.
+        static int ReadShipmentCount()
+        {
+            bool isValid;
+            int size;
+
+            do
+            {
+                Console.Write("Enter Shipment Size (1-20): ");
+                string input = Console.ReadLine() ?? "";
+
+                isValid =
+                    int.TryParse(input, out size) &&
+                    size >= 1 &&
+                    size <= 20;
+
+                if (!isValid)
+                    Console.WriteLine("Invalid input. Please enter a number between 1 and 20.");
+
+            } while (!isValid);
+
+            return size;
+        }
+
+
+        //========================ASSIGNMENT 7==============================
+
+        static void RunAssignment7()
+        {
+            Console.WriteLine("\n========== Assignment 7 ==========");
+
+            RunAssignment7Part1();
+
+            // Part 2 
+            RunAssignment7Part2();
+        }
+
+        static void RunAssignment7Part1()
+        {
+            Console.WriteLine("\nPart 1 - Q01");
+
+            Console.WriteLine("""
+        (A) Method Overloading:
+        Same method name with different parameters.
+        The difference can be in number, types, or order of parameters.
+
+        Method Overriding:
+        A child class provides a different implementation
+        of an inherited virtual or abstract method using override.
+
+        (B) Static Binding (Early Binding):
+        Method selection happens at compile time.
+        Example: Method Hiding using new.
+
+        Dynamic Binding (Late Binding):
+        Method selection happens at runtime depending
+        on the actual object type.
+        Example: Method Overriding using virtual and override.
+        """);
+
+            Console.WriteLine("\nPart 1 - Q02");
+
+            Console.WriteLine("""
+        (A) Sealed Keyword:
+        Prevents other classes from inheriting from a sealed class.
+
+        Example:
+        sealed class Parent { }
+
+        (B) Sealed Class:
+        Prevents inheritance.
+
+        Sealed Override Method:
+        Prevents further derived classes from overriding
+        that method again.
+        """);
+        }
+
+
+        static void RunAssignment7Part2()
+        {
+            //Main Checklist
+
+            //b.create delivey center
+            DeliveryCenter delivery = new DeliveryCenter();
+            //d.StandardShipment
+            StandardShipment standardShipm = new StandardShipment("STD01", "Books", 3.5, 15m, new DeliveryAddress("Irbid", "harta", 20));
+            //e.ExpressShipment
+            ExpressShipment expressShipm = new ExpressShipment("EXP10" , "Laptop", 2.5 , 15m , new DeliveryAddress("Amman" ,"marka" , 34),10m);
+            //f.InternationalShipment
+            InternationalShipment internationalShipm = new InternationalShipment("INT33" , "Clothes", 5.0 , 30m , new DeliveryAddress("Blqa" ,"umQais" , 117),25m , "Jordan");
+            //g.Add all shipments to Delivery Center
+            delivery.AddShipment(standardShipm);
+            delivery.AddShipment(expressShipm);
+            delivery.AddShipment(internationalShipm);
+            //h.print all shipments
+            delivery.PrintAllShipments();
+            //i.call DeliveryHelper .printShipmentDetails() for each shipment
+            Console.WriteLine("\n\n\n-----Call DeliveryHelper .printShipmentDetails() for each shipment---\n");
+            DeliveryHelper.PrintShipmentDetail(standardShipm);
+            DeliveryHelper.PrintShipmentDetail(expressShipm);
+            DeliveryHelper.PrintShipmentDetail(internationalShipm);
+            //j.Demonstrate both versions of UpdateWeight => for ex on StandardShipment
+            //First Verion
+            standardShipm.UpdateWeight(3.23);
+            Console.WriteLine("\n\nAfter First Update :");
+            standardShipm.PrintShipment();
+
+            //second version
+            standardShipm.UpdateWeight(5.27, 0.4);
+            Console.WriteLine("\nAfter Second Update :");
+            standardShipm.PrintShipment();
+
+
+            //k.Create Shipment[]  & print all in the loop
+            Console.WriteLine("\n\n\n----- Print all Shipment[] items using loop---\n");
+            Shipment[] shipments = [standardShipm, expressShipm,internationalShipm];
+            foreach(Shipment shipment in shipments)
+            {
+                shipment.PrintShipment();
+
+            }
+            //l.Demonstrate Sealed Class & Sealed Method
+            //Sealed class: No one (class) can inherit it.  ====> Sealed class (prevent inheritance)
+            //sealed Method : when you point the method as sealed method, the derived class cannot override this method  even if it was pointed as virtual ===>Sealed Method (prevent override)
+
+
+ 
         }
     }
 }

@@ -66,5 +66,11 @@ namespace assignment5_SmartDeliveryManagementSystem.Shipments
             Console.WriteLine($"Destination Country   : {DestinationCountry} ");
             Console.WriteLine($"CustomsFee   : {CustomsFee} ");
         }
+
+
+        public virtual void GenerateCustomReport()
+        {
+            Console.WriteLine("Custom Report");
+        }
     }
 }

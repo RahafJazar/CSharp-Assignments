@@ -159,7 +159,7 @@ namespace assignment5_SmartDeliveryManagementSystem
             Console.WriteLine($"Delivery Fee   : {DeliveryFee} EGP"  );
             Console.WriteLine($"Estimated Cost : {EstimatedCost}  EGP");
             Console.WriteLine($"Destination    : {Destination.GetFullAddress()}");
-            Console.WriteLine("=======================================");
+            
         }
 
 
