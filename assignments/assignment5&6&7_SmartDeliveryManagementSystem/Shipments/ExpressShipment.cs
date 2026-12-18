@@ -31,5 +31,11 @@ namespace assignment5_SmartDeliveryManagementSystem.Shipments
             ExtraFee = extraFee;
         
         }
+
+        public override void PrintShipment()
+        {
+            base.PrintShipment();
+            Console.WriteLine($"Extra Fee   : {ExtraFee} EGP");
+        }
     }
 }
