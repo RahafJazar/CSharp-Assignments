@@ -3,36 +3,8 @@
   "WorkspaceRootPath": "C:\\Users\\User\\CSharp-Assignments\\assignments\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|c:\\users\\user\\csharp-assignments\\assignments\\assignment5and6_smartdeliverymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|solutionrelative:assignment5and6_smartdeliverymanagementsystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|c:\\users\\user\\csharp-assignments\\assignments\\assignment5and6_smartdeliverymanagementsystem\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|solutionrelative:assignment5and6_smartdeliverymanagementsystem\\shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|c:\\users\\user\\csharp-assignments\\assignments\\assignment5and6_smartdeliverymanagementsystem\\shipments\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|solutionrelative:assignment5and6_smartdeliverymanagementsystem\\shipments\\expressshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|c:\\users\\user\\csharp-assignments\\assignments\\assignment5and6_smartdeliverymanagementsystem\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|solutionrelative:assignment5and6_smartdeliverymanagementsystem\\deliverycenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|c:\\users\\user\\csharp-assignments\\assignments\\assignment5and6_smartdeliverymanagementsystem\\shipments\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|solutionrelative:assignment5and6_smartdeliverymanagementsystem\\shipments\\standardshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|c:\\users\\user\\csharp-assignments\\assignments\\assignment5and6_smartdeliverymanagementsystem\\shipments\\priorityinternationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|solutionrelative:assignment5and6_smartdeliverymanagementsystem\\shipments\\priorityinternationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|c:\\users\\user\\csharp-assignments\\assignments\\assignment5and6_smartdeliverymanagementsystem\\shipments\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|solutionrelative:assignment5and6_smartdeliverymanagementsystem\\shipments\\internationalshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|c:\\users\\user\\csharp-assignments\\assignments\\assignment5and6_smartdeliverymanagementsystem\\shipments\\completedshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|solutionrelative:assignment5and6_smartdeliverymanagementsystem\\shipments\\completedshipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assignment5AND6_SmartDeliveryManagementSystem\\Program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{873F9BFE-967B-45DA-8BE9-BDBB87E548F0}|assignments\\assignments.csproj|c:\\users\\user\\csharp-assignments\\assignments\\assignments\\assignments.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
@@ -42,12 +14,36 @@
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\downloads\\Program_Organized_Assignment5_6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|c:\\users\\user\\csharp-assignments\\assignments\\assignment5and6_smartdeliverymanagementsystem\\deliveryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|solutionrelative:assignment5and6_smartdeliverymanagementsystem\\deliveryhelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\ExpressShipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\ExpressShipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|c:\\users\\user\\csharp-assignments\\assignments\\assignment5and6_smartdeliverymanagementsystem\\assignment5and6_smartdeliverymanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{E196585C-A4E4-5C9F-7CA2-4615D839896B}|assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj|solutionrelative:assignment5and6_smartdeliverymanagementsystem\\assignment5and6_smartdeliverymanagementsystem.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\InternationalShipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\InternationalShipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\PriorityInternationalShipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\PriorityInternationalShipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\StandardShipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\StandardShipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\CompletedShipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\CompletedShipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\DeliveryCenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assignment5AND6_SmartDeliveryManagementSystem\\DeliveryCenter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assignment5AND6_SmartDeliveryManagementSystem\\Shipment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\DeliveryHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:assignment5AND6_SmartDeliveryManagementSystem\\DeliveryHelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -81,44 +77,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "StandardShipment.cs",
-              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\StandardShipment.cs",
-              "RelativeDocumentMoniker": "assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\StandardShipment.cs",
-              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\StandardShipment.cs",
-              "RelativeToolTip": "assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\StandardShipment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T05:00:18.694Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "Shipment.cs",
-              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipment.cs",
-              "RelativeDocumentMoniker": "assignment5AND6_SmartDeliveryManagementSystem\\Shipment.cs",
-              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipment.cs",
-              "RelativeToolTip": "assignment5AND6_SmartDeliveryManagementSystem\\Shipment.cs",
-              "ViewState": "AgIAAI0AAAAAAAAAAAAowJgAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-17T19:12:43.473Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
               "DocumentIndex": 3,
-              "Title": "DeliveryCenter.cs",
-              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\DeliveryCenter.cs",
-              "RelativeDocumentMoniker": "assignment5AND6_SmartDeliveryManagementSystem\\DeliveryCenter.cs",
-              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\DeliveryCenter.cs",
-              "RelativeToolTip": "assignment5AND6_SmartDeliveryManagementSystem\\DeliveryCenter.cs",
-              "ViewState": "AgIAAEwAAAAAAAAAAAAAwFMAAAAmAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-17T19:38:50.555Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
               "Title": "ExpressShipment.cs",
               "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\ExpressShipment.cs",
               "RelativeDocumentMoniker": "assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\ExpressShipment.cs",
@@ -126,37 +85,11 @@
               "RelativeToolTip": "assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\ExpressShipment.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T05:34:15.792Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-18T05:34:15.792Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Program.cs",
-              "RelativeDocumentMoniker": "assignment5AND6_SmartDeliveryManagementSystem\\Program.cs",
-              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Program.cs",
-              "RelativeToolTip": "assignment5AND6_SmartDeliveryManagementSystem\\Program.cs",
-              "ViewState": "AgIAAFsCAAAAAAAAAAAYwGwCAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-17T19:12:44.329Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "PriorityInternationalShipment.cs",
-              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\PriorityInternationalShipment.cs",
-              "RelativeDocumentMoniker": "assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\PriorityInternationalShipment.cs",
-              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\PriorityInternationalShipment.cs",
-              "RelativeToolTip": "assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\PriorityInternationalShipment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T04:48:46.796Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "InternationalShipment.cs",
               "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\InternationalShipment.cs",
               "RelativeDocumentMoniker": "assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\InternationalShipment.cs",
@@ -168,27 +101,38 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "assignments.csproj",
-              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignments\\assignments.csproj",
-              "RelativeDocumentMoniker": "assignments\\assignments.csproj",
-              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignments\\assignments.csproj",
-              "RelativeToolTip": "assignments\\assignments.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-18T05:09:50.641Z"
+              "DocumentIndex": 5,
+              "Title": "PriorityInternationalShipment.cs",
+              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\PriorityInternationalShipment.cs",
+              "RelativeDocumentMoniker": "assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\PriorityInternationalShipment.cs",
+              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\PriorityInternationalShipment.cs",
+              "RelativeToolTip": "assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\PriorityInternationalShipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAABIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T04:48:46.796Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Program_Organized_Assignment5_6.cs",
-              "DocumentMoniker": "C:\\downloads\\Program_Organized_Assignment5_6.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\downloads\\Program_Organized_Assignment5_6.cs",
-              "ToolTip": "C:\\downloads\\Program_Organized_Assignment5_6.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\downloads\\Program_Organized_Assignment5_6.cs",
-              "ViewState": "AgIAAPcBAAAAAAAAAAAYwP0BAAAfAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "StandardShipment.cs",
+              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\StandardShipment.cs",
+              "RelativeDocumentMoniker": "assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\StandardShipment.cs",
+              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\StandardShipment.cs",
+              "RelativeToolTip": "assignment5AND6_SmartDeliveryManagementSystem\\Shipments\\StandardShipment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-18T05:08:54.263Z"
+              "WhenOpened": "2026-12-18T05:00:18.694Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Program.cs",
+              "RelativeDocumentMoniker": "assignment5AND6_SmartDeliveryManagementSystem\\Program.cs",
+              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Program.cs",
+              "RelativeToolTip": "assignment5AND6_SmartDeliveryManagementSystem\\Program.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T19:12:44.329Z"
             },
             {
               "$type": "Document",
@@ -204,6 +148,55 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DeliveryCenter.cs",
+              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\DeliveryCenter.cs",
+              "RelativeDocumentMoniker": "assignment5AND6_SmartDeliveryManagementSystem\\DeliveryCenter.cs",
+              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\DeliveryCenter.cs",
+              "RelativeToolTip": "assignment5AND6_SmartDeliveryManagementSystem\\DeliveryCenter.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAAwFMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T19:38:50.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Shipment.cs",
+              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipment.cs",
+              "RelativeDocumentMoniker": "assignment5AND6_SmartDeliveryManagementSystem\\Shipment.cs",
+              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\Shipment.cs",
+              "RelativeToolTip": "assignment5AND6_SmartDeliveryManagementSystem\\Shipment.cs",
+              "ViewState": "AgIAAI0AAAAAAAAAAAAowJgAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-17T19:12:43.473Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "assignments.csproj",
+              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignments\\assignments.csproj",
+              "RelativeDocumentMoniker": "assignments\\assignments.csproj",
+              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignments\\assignments.csproj",
+              "RelativeToolTip": "assignments\\assignments.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-12-18T05:09:50.641Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program_Organized_Assignment5_6.cs",
+              "DocumentMoniker": "C:\\downloads\\Program_Organized_Assignment5_6.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\downloads\\Program_Organized_Assignment5_6.cs",
+              "ToolTip": "C:\\downloads\\Program_Organized_Assignment5_6.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\downloads\\Program_Organized_Assignment5_6.cs",
+              "ViewState": "AgIAAPcBAAAAAAAAAAAYwP0BAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-18T05:08:54.263Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 10,
               "Title": "DeliveryHelper.cs",
               "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\DeliveryHelper.cs",
@@ -213,18 +206,6 @@
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-18T04:43:43.247Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "assignment5AND6_SmartDeliveryManagementSystem.csproj",
-              "DocumentMoniker": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj",
-              "RelativeDocumentMoniker": "assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj",
-              "ToolTip": "C:\\Users\\User\\CSharp-Assignments\\assignments\\assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj",
-              "RelativeToolTip": "assignment5AND6_SmartDeliveryManagementSystem\\assignment5AND6_SmartDeliveryManagementSystem.csproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
-              "WhenOpened": "2026-12-18T04:43:32.279Z"
             }
           ]
         }
