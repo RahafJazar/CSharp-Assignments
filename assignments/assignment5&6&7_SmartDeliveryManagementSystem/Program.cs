@@ -627,5 +627,110 @@ namespace assignment5_SmartDeliveryManagementSystem
 
  
         }
+
+
+
+        //========================ASSIGNMENT 8==============================
+
+        static void RunAssignment8()
+        {
+            Console.WriteLine("\n========== Assignment 7 ==========");
+
+            RunAssignment8Part1();
+
+            // Part 2 
+            RunAssignment8Part2();
+        }
+
+
+        static void RunAssignment8Part1()
+        {
+            Console.WriteLine("\nPart 1 - Q01");
+
+            Console.WriteLine("""
+        (A) Abstraction :
+        We use it to hide entire implementation of the class
+        > and when we use abstract key with the class , means you cann't create object from it  
+
+        (B)  Why Abstraction Considered of four pillars OOP :
+        because it allows us to hide unnecessary implementation details and expose only the essential features of an object. 
+        The user Only know ""what"" this object do , but not know ""how"" it does it . 
+        """);
+
+            Console.WriteLine("\nPart 1 - Q02");
+
+            Console.WriteLine("""
+        (A) Difference  Abstract classes  & interfaces:
+        abstract class  =>
+        1- it's a class (Is-a Relationship) ,  you can iherit it , but you cann't create object from it (it cann't be instantiated ) .
+        2- It's can include fields , methods(concrete & abstract methods ) , constructors .
+
+        interface =>
+        1- It's a Contract (Not have a relationship) , you can't inherit it , and you cann't create object from it (it cann't be instantiated ) .
+        2- It's cann't contain instance fields . 
+        3- It can contain method declaration & method defaultt implementation ( certainly supported in C#8).
+
+        B)When I would choose interface instead of Abstract Class 
+        1-If there's No relation ship between types who have same behavior , Ex:Animal & personcan Eat but they don't have a "IS-a" relationship.
+       
+
+        C)Multipe Inherit & Multiple Interfaces implement.
+        Multipe Inherit classes => You cann't
+         Multiple Interfaces implement => Yes ,I can 
+        
+        """);
+        }
+
+
+        static void RunAssignment8Part2()
+        {
+            //Main Checklist
+
+            //b.create delivey center
+            DeliveryCenter delivery = new DeliveryCenter();
+            //d.StandardShipment
+            StandardShipment standardShipm = new StandardShipment("STD01", "Books", 3.5, 15m, new DeliveryAddress("Irbid", "harta", 20));
+            //e.ExpressShipment
+            ExpressShipment expressShipm = new ExpressShipment("EXP10", "Laptop", 2.5, 15m, new DeliveryAddress("Amman", "marka", 34), 10m);
+            //f.InternationalShipment
+            InternationalShipment internationalShipm = new InternationalShipment("INT33", "Clothes", 5.0, 30m, new DeliveryAddress("Blqa", "umQais", 117), 25m, "Jordan");
+            //g.Add all shipments to Delivery Center
+            delivery.AddShipment(standardShipm);
+            delivery.AddShipment(expressShipm);
+            delivery.AddShipment(internationalShipm);
+            //h.print all shipments
+            delivery.PrintAllShipments();
+            //i.call DeliveryHelper .printShipmentDetails() for each shipment
+            Console.WriteLine("\n\n\n-----Call DeliveryHelper .printShipmentDetails() for each shipment---\n");
+            DeliveryHelper.PrintShipmentDetail(standardShipm);
+            DeliveryHelper.PrintShipmentDetail(expressShipm);
+            DeliveryHelper.PrintShipmentDetail(internationalShipm);
+            //j.Demonstrate both versions of UpdateWeight => for ex on StandardShipment
+            //First Verion
+            standardShipm.UpdateWeight(3.23);
+            Console.WriteLine("\n\nAfter First Update :");
+            standardShipm.PrintShipment();
+
+            //second version
+            standardShipm.UpdateWeight(5.27, 0.4);
+            Console.WriteLine("\nAfter Second Update :");
+            standardShipm.PrintShipment();
+
+
+            //k.Create Shipment[]  & print all in the loop
+            Console.WriteLine("\n\n\n----- Print all Shipment[] items using loop---\n");
+            Shipment[] shipments = [standardShipm, expressShipm, internationalShipm];
+            foreach (Shipment shipment in shipments)
+            {
+                shipment.PrintShipment();
+
+            }
+            //l.Demonstrate Sealed Class & Sealed Method
+            //Sealed class: No one (class) can inherit it.  ====> Sealed class (prevent inheritance)
+            //sealed Method : when you point the method as sealed method, the derived class cannot override this method  even if it was pointed as virtual ===>Sealed Method (prevent override)
+
+
+
+        }
     }
 }

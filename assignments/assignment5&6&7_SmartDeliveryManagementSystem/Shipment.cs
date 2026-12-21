@@ -4,7 +4,7 @@ using System.Text;
 
 namespace assignment5_SmartDeliveryManagementSystem
 {
-    internal class Shipment
+    internal abstract class Shipment
     {
 		//1.Private fields
 		private string? trackingCode;
@@ -13,7 +13,7 @@ namespace assignment5_SmartDeliveryManagementSystem
 	    private decimal  deliveryFee;
 	    private DeliveryAddress  destination;
 
-
+	
  
 
         //2.Public Parameters 
@@ -68,6 +68,8 @@ namespace assignment5_SmartDeliveryManagementSystem
 			
 		}
 
+	 
+
 		//overloading
 		public void UpdateWeight(double weight)
 		{
@@ -95,10 +97,12 @@ namespace assignment5_SmartDeliveryManagementSystem
 		//Read/Write
 		public DeliveryAddress Destination { get; set; }
 		//Computed Property
-		public virtual decimal EstimatedCost
-		{
-			get => DeliveryFee + ((decimal)Weight * 5);
-		}
+
+		//each shipment type calculates it's own estimated cost
+		public abstract decimal EstimatedCost { get;  }
+		//{
+		//	get => DeliveryFee + ((decimal)Weight * 5);
+		//}
 
 
 		//3.Overloading Constructor 
@@ -150,17 +154,20 @@ namespace assignment5_SmartDeliveryManagementSystem
 				DeliveryFee = newFee;
 			}
 		}
-        public virtual void PrintShipment()
-        {
-            Console.WriteLine($"========== {this.GetType().Name} Details ==========");
-            Console.WriteLine($"Tracking Code  : {TrackingCode}");
-            Console.WriteLine($"Description    : {Description}");
-            Console.WriteLine($"Weight         : {Weight}");
-            Console.WriteLine($"Delivery Fee   : {DeliveryFee} EGP"  );
-            Console.WriteLine($"Estimated Cost : {EstimatedCost}  EGP");
-            Console.WriteLine($"Destination    : {Destination.GetFullAddress()}");
+
+
+        //each shipment type calculates prints  it's own  info
+        public abstract void PrintShipment();
+        //{
+        //    Console.WriteLine($"========== {this.GetType().Name} Details ==========");
+        //    Console.WriteLine($"Tracking Code  : {TrackingCode}");
+        //    Console.WriteLine($"Description    : {Description}");
+        //    Console.WriteLine($"Weight         : {Weight}");
+        //    Console.WriteLine($"Delivery Fee   : {DeliveryFee} EGP"  );
+        //    Console.WriteLine($"Estimated Cost : {EstimatedCost}  EGP");
+        //    Console.WriteLine($"Destination    : {Destination.GetFullAddress()}");
             
-        }
+        //}
 
 
     }
