@@ -1,10 +1,12 @@
-﻿using System;
+﻿using assignment5_SmartDeliveryManagementSystem.Interfaces;
+using System;
 using System.Collections.Generic;
+using System.Net.NetworkInformation;
 using System.Text;
 
 namespace assignment5_SmartDeliveryManagementSystem.Shipments
 {
-    internal class ExpressShipment:Shipment
+    internal class ExpressShipment:Shipment,ITrackable,IInsurable
     {
         private decimal extraFee;
         public decimal ExtraFee
@@ -25,7 +27,7 @@ namespace assignment5_SmartDeliveryManagementSystem.Shipments
         }
 
         //override the Estimated Cost
-        public override decimal EstimatedCost => base.EstimatedCost+20;
+        public override decimal EstimatedCost => DeliveryFee + ((decimal)Weight * 8);
 
         public ExpressShipment(string trackingCode, string description, double weight, decimal deliveryFee, DeliveryAddress destination ,decimal extraFee) : base(trackingCode, description, weight, deliveryFee, destination) {
             ExtraFee = extraFee;
@@ -34,8 +36,22 @@ namespace assignment5_SmartDeliveryManagementSystem.Shipments
 
         public override void PrintShipment()
         {
-            base.PrintShipment();
+            Console.WriteLine($"Express Shipment ");
+            Console.WriteLine($"Tracking Code  : {TrackingCode}");  
             Console.WriteLine($"Extra Fee   : {ExtraFee} EGP");
+            Console.WriteLine($"Estimated Cost : {EstimatedCost}  EGP");
+            Console.WriteLine($"----------------------------------------------------");
+        }
+
+        public string GetTrackingStatus()
+        {
+ 
+            return $"Shipment {TrackingCode} is Out of Delivery .";
+        }
+
+        public decimal CalculateInsurance()
+        {
+            return EstimatedCost * 0.08m;
         }
     }
 }

@@ -1,10 +1,12 @@
-﻿using System;
+﻿using assignment5_SmartDeliveryManagementSystem.Interfaces;
+using System;
 using System.Collections.Generic;
+using System.Net.NetworkInformation;
 using System.Text;
 
 namespace assignment5_SmartDeliveryManagementSystem.Shipments
 {
-    internal class InternationalShipment:Shipment
+    internal class InternationalShipment:Shipment,ITrackable,IInsurable
     {
 
         //private fields
@@ -50,7 +52,7 @@ namespace assignment5_SmartDeliveryManagementSystem.Shipments
         }
 
 
-        public override decimal EstimatedCost => base.EstimatedCost+customsFee;
+        public override decimal EstimatedCost => DeliveryFee + ((decimal)Weight * 12);
 
 
         public InternationalShipment(string trackingCode, string description, double weight, decimal deliveryFee, DeliveryAddress destination, decimal customsFee ,string destinationCountry) : base(trackingCode, description, weight, deliveryFee, destination)
@@ -62,15 +64,29 @@ namespace assignment5_SmartDeliveryManagementSystem.Shipments
 
         public override void PrintShipment()
         {
-            base.PrintShipment();
+            Console.WriteLine($"International  Shipment  ");
+            Console.WriteLine($"Tracking Code  : {TrackingCode}");
             Console.WriteLine($"Destination Country   : {DestinationCountry} ");
-            Console.WriteLine($"CustomsFee   : {CustomsFee} ");
+            Console.WriteLine($"Estimated Cost : {EstimatedCost}  EGP");
+            Console.WriteLine($"----------------------------------------------------");
         }
 
 
         public virtual void GenerateCustomReport()
         {
             Console.WriteLine("Custom Report");
+        }
+
+        public string GetTrackingStatus()
+        {
+
+
+            return $"Shipment {TrackingCode} has been Delivered.";
+        }
+
+        public decimal CalculateInsurance()
+        {
+            return EstimatedCost * 0.12m;
         }
     }
 }

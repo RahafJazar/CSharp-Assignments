@@ -1,4 +1,5 @@
-﻿ using System;
+﻿using assignment5_SmartDeliveryManagementSystem.Interfaces;
+using System;
 using System.Collections.Generic;
 using System.Text;
 
@@ -92,6 +93,25 @@ namespace assignment5_SmartDeliveryManagementSystem
                     shipments[i].PrintShipment();
                 }
               
+            }
+        }
+
+        public void PrintTrackingStatuses()
+        {
+
+            //declare type : interface - fixed at compile time 
+            foreach(ITrackable t in shipments)
+            {
+                Console.WriteLine(t.GetTrackingStatus());
+            }
+        }
+        public void  PrintInsurableCost()
+        {
+
+            //declare type : interface - fixed at compile time 
+            foreach(IInsurable t in shipments)
+            {
+                Console.WriteLine(t.CalculateInsurance());
             }
         }
     }

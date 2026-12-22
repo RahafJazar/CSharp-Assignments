@@ -1,4 +1,5 @@
-﻿using assignment5_SmartDeliveryManagementSystem.Shipments;
+﻿using assignment5_SmartDeliveryManagementSystem.Interfaces;
+using assignment5_SmartDeliveryManagementSystem.Shipments;
 using System.Data;
 
 namespace assignment5_SmartDeliveryManagementSystem
@@ -15,6 +16,7 @@ namespace assignment5_SmartDeliveryManagementSystem
                 Console.WriteLine("1- Run Assignment 5");
                 Console.WriteLine("2- Run Assignment 6");
                 Console.WriteLine("3- Run Assignment 7");
+                Console.WriteLine("4- Run Assignment 8");
                 Console.WriteLine("0- Exit");
                 Console.Write("Choose an option: ");
 
@@ -31,6 +33,9 @@ namespace assignment5_SmartDeliveryManagementSystem
                         break;
                     case "3":
                         RunAssignment7();
+                        break;
+                    case "4":
+                        RunAssignment8();
                         break;
 
                     case "0":
@@ -91,14 +96,14 @@ namespace assignment5_SmartDeliveryManagementSystem
             // Part 2 - Q02
             Console.WriteLine("\nPart 2 - Q02");
 
-            Shipment shipment = new Shipment(
-                "RT04",
-                "Ship0",
-                45,
-                2,
-                new DeliveryAddress("Amman", "Swelih", 45));
+            //Shipment shipment = new Shipment(
+            //    "RT04",
+            //    "Ship0",
+            //    45,
+            //    2,
+            //    new DeliveryAddress("Amman", "Swelih", 45));
 
-            shipment.PrintShipment();
+            //shipment.PrintShipment();
 
             // Part 2 - Q06
             RunAssignment5ShipmentManagement();
@@ -178,14 +183,14 @@ namespace assignment5_SmartDeliveryManagementSystem
                 DeliveryAddress destination =
                     new DeliveryAddress(city, street, buildingNumber);
 
-                Shipment newShipment = new Shipment(
-                    trackingCode,
-                    description,
-                    weight,
-                    deliveryFee,
-                    destination);
+                //Shipment newShipment = new Shipment(
+                //    trackingCode,
+                //    description,
+                //    weight,
+                //    deliveryFee,
+                //    destination);
 
-                center.AddShipment(newShipment);
+                //center.AddShipment(newShipment);
             }
 
             // d - Print all shipments
@@ -686,44 +691,47 @@ namespace assignment5_SmartDeliveryManagementSystem
         {
             //Main Checklist
 
-            //b.create delivey center
+            //.create delivey center
             DeliveryCenter delivery = new DeliveryCenter();
-            //d.StandardShipment
-            StandardShipment standardShipm = new StandardShipment("STD01", "Books", 3.5, 15m, new DeliveryAddress("Irbid", "harta", 20));
-            //e.ExpressShipment
-            ExpressShipment expressShipm = new ExpressShipment("EXP10", "Laptop", 2.5, 15m, new DeliveryAddress("Amman", "marka", 34), 10m);
-            //f.InternationalShipment
-            InternationalShipment internationalShipm = new InternationalShipment("INT33", "Clothes", 5.0, 30m, new DeliveryAddress("Blqa", "umQais", 117), 25m, "Jordan");
-            //g.Add all shipments to Delivery Center
+            //a.StandardShipment
+            StandardShipment standardShipm = new StandardShipment("SH001", "Laptop", 9, 50m, new DeliveryAddress("Irbid", "harta", 20));
+            //b.ExpressShipment
+            ExpressShipment expressShipm = new ExpressShipment("SH002", "TV", 5, 60m, new DeliveryAddress("Amman", "marka", 34), 30m);
+            //c.InternationalShipment
+            InternationalShipment internationalShipm = new InternationalShipment("SH003", "XBox", 15, 80m, new DeliveryAddress("quala", "bkhanus", 117), 25m, "Germany");
+            //d.Add all shipments to Delivery Center
             delivery.AddShipment(standardShipm);
             delivery.AddShipment(expressShipm);
             delivery.AddShipment(internationalShipm);
-            //h.print all shipments
+            //e.print all shipments
             delivery.PrintAllShipments();
-            //i.call DeliveryHelper .printShipmentDetails() for each shipment
-            Console.WriteLine("\n\n\n-----Call DeliveryHelper .printShipmentDetails() for each shipment---\n");
-            DeliveryHelper.PrintShipmentDetail(standardShipm);
-            DeliveryHelper.PrintShipmentDetail(expressShipm);
-            DeliveryHelper.PrintShipmentDetail(internationalShipm);
-            //j.Demonstrate both versions of UpdateWeight => for ex on StandardShipment
-            //First Verion
-            standardShipm.UpdateWeight(3.23);
-            Console.WriteLine("\n\nAfter First Update :");
-            standardShipm.PrintShipment();
-
-            //second version
-            standardShipm.UpdateWeight(5.27, 0.4);
-            Console.WriteLine("\nAfter Second Update :");
-            standardShipm.PrintShipment();
+            //f.Prnt the tracking status  for each shipment
+            Console.WriteLine("\n\n\n----Tracking  status---\n");
+            DeliveryReport.PrintShipment((ITrackable)standardShipm);
+            DeliveryReport.PrintShipment((ITrackable)expressShipm);
+            DeliveryReport.PrintShipment((ITrackable)internationalShipm);
+            //g.Prnt the  insurance cost  for each shipment
+            Console.WriteLine("\n\n\n----Insurance Cost---\n");
+            DeliveryReport.PrintInsurance((IInsurable)standardShipm);
+            DeliveryReport.PrintInsurance((IInsurable)expressShipm);
+            DeliveryReport.PrintInsurance((IInsurable)internationalShipm);
 
 
-            //k.Create Shipment[]  & print all in the loop
-            Console.WriteLine("\n\n\n----- Print all Shipment[] items using loop---\n");
-            Shipment[] shipments = [standardShipm, expressShipm, internationalShipm];
-            foreach (Shipment shipment in shipments)
+
+            Console.WriteLine("\n\n\n----Print Tracking Statuses && Insurance COst using array of interfaces ---\n");
+            //h. store shipments Objects in Itrackable[] array and print their statuses 
+            ITrackable[] trackableArr = [standardShipm, expressShipm, internationalShipm];
+            foreach(ITrackable t in trackableArr)
             {
-                shipment.PrintShipment();
+                Console.WriteLine(t.GetTrackingStatus());
+            }
 
+
+            //i . store shipments Objects in IInsurable[] array and print their cost  
+            ITrackable[] insurableArr = [standardShipm, expressShipm, internationalShipm];
+            foreach (IInsurable r in insurableArr)
+            {
+                Console.WriteLine ( $"{r.GetType().Name} Insurance {r.CalculateInsurance()}");
             }
             //l.Demonstrate Sealed Class & Sealed Method
             //Sealed class: No one (class) can inherit it.  ====> Sealed class (prevent inheritance)
