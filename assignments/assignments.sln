@@ -17,7 +17,11 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "assignment4", "assignment4\
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "session5Task2_GymManagementStudio", "session5Task2\session5Task2_GymManagementStudio.csproj", "{5C9BC74C-03CB-47B2-A8D3-9258434641DE}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "assignment5&6&7&8_SmartDeliveryManagementSystem", "assignment5&6&7_SmartDeliveryManagementSystem\assignment5&6&7&8_SmartDeliveryManagementSystem.csproj", "{09D62CA0-725E-38C6-44B3-EF9EA275634D}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "assignment5&6&7_SmartDeliveryManagementSystem", "assignment5&6&7_SmartDeliveryManagementSystem\assignment5&6&7_SmartDeliveryManagementSystem.csproj", "{09D62CA0-725E-38C6-44B3-EF9EA275634D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "session7Task_DiscountSystem", "session7Task_DiscountSystem\session7Task_DiscountSystem.csproj", "{E3840DC4-54DE-4A0D-B280-03DC28035360}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "assignment5To9_SmartDeliveryManagementSystem", "assignment5&6&7&8_SmartDeliveryManagementSystem\assignment5To9_SmartDeliveryManagementSystem.csproj", "{C7326A89-0836-BCA9-E4E1-E3E467CD5A34}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -125,6 +129,30 @@ Global
 		{09D62CA0-725E-38C6-44B3-EF9EA275634D}.Release|x64.Build.0 = Release|Any CPU
 		{09D62CA0-725E-38C6-44B3-EF9EA275634D}.Release|x86.ActiveCfg = Release|Any CPU
 		{09D62CA0-725E-38C6-44B3-EF9EA275634D}.Release|x86.Build.0 = Release|Any CPU
+		{E3840DC4-54DE-4A0D-B280-03DC28035360}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E3840DC4-54DE-4A0D-B280-03DC28035360}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E3840DC4-54DE-4A0D-B280-03DC28035360}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{E3840DC4-54DE-4A0D-B280-03DC28035360}.Debug|x64.Build.0 = Debug|Any CPU
+		{E3840DC4-54DE-4A0D-B280-03DC28035360}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{E3840DC4-54DE-4A0D-B280-03DC28035360}.Debug|x86.Build.0 = Debug|Any CPU
+		{E3840DC4-54DE-4A0D-B280-03DC28035360}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E3840DC4-54DE-4A0D-B280-03DC28035360}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E3840DC4-54DE-4A0D-B280-03DC28035360}.Release|x64.ActiveCfg = Release|Any CPU
+		{E3840DC4-54DE-4A0D-B280-03DC28035360}.Release|x64.Build.0 = Release|Any CPU
+		{E3840DC4-54DE-4A0D-B280-03DC28035360}.Release|x86.ActiveCfg = Release|Any CPU
+		{E3840DC4-54DE-4A0D-B280-03DC28035360}.Release|x86.Build.0 = Release|Any CPU
+		{C7326A89-0836-BCA9-E4E1-E3E467CD5A34}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7326A89-0836-BCA9-E4E1-E3E467CD5A34}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7326A89-0836-BCA9-E4E1-E3E467CD5A34}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{C7326A89-0836-BCA9-E4E1-E3E467CD5A34}.Debug|x64.Build.0 = Debug|Any CPU
+		{C7326A89-0836-BCA9-E4E1-E3E467CD5A34}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{C7326A89-0836-BCA9-E4E1-E3E467CD5A34}.Debug|x86.Build.0 = Debug|Any CPU
+		{C7326A89-0836-BCA9-E4E1-E3E467CD5A34}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7326A89-0836-BCA9-E4E1-E3E467CD5A34}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7326A89-0836-BCA9-E4E1-E3E467CD5A34}.Release|x64.ActiveCfg = Release|Any CPU
+		{C7326A89-0836-BCA9-E4E1-E3E467CD5A34}.Release|x64.Build.0 = Release|Any CPU
+		{C7326A89-0836-BCA9-E4E1-E3E467CD5A34}.Release|x86.ActiveCfg = Release|Any CPU
+		{C7326A89-0836-BCA9-E4E1-E3E467CD5A34}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

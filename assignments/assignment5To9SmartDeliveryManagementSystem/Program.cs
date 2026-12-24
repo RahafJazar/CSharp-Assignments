@@ -639,7 +639,7 @@ namespace assignment5_SmartDeliveryManagementSystem
 
         static void RunAssignment8()
         {
-            Console.WriteLine("\n========== Assignment 7 ==========");
+            Console.WriteLine("\n========== Assignment 8 ==========");
 
             RunAssignment8Part1();
 
@@ -740,5 +740,99 @@ namespace assignment5_SmartDeliveryManagementSystem
 
 
         }
+
+
+
+        //========================ASSIGNMENT 9==============================
+
+        static void RunAssignmen9()
+        {
+            Console.WriteLine("\n========== Assignment 9 ==========");
+
+            RunAssignment8Part9();
+
+            // Part 2 
+            //RunAssignment8Part9();
+        }
+
+
+        static void RunAssignment8Part9()
+        {
+            Console.WriteLine("\nPart 1 - Q01");
+
+            Console.WriteLine("""
+        (A) copying object  reference:
+        assign object vriable to another object copy the reference , so both will assign to same reference address .
+        if you change one of them the other will be  affected.
+
+
+
+        (B)  Assigning object to object create another object?
+        No , both will  assign to same  object (copy the reference).
+
+        (C) copying object: means  I want to copy data of this object to another object , and they will not  affect each of them.
+        copying the reference : make them assign to same reference(refer to same object)
+        """);
+
+            Console.WriteLine("\nPart 1 - Q02");
+
+            Console.WriteLine("""
+        (A)  Shallow copy : copy the content of object except the entire objects(copy the reference of it's reference type members)
+
+        (B)  Deep copy : copy the content of object s(copy all mutable reference type members.
+
+        (C) they only their references will copy . so if you change of their data  ->  the copied object willbe  affected.
+
+        (D) new independent objects  are created for the referenced data .  -> copy the ddata not the reference.
+
+        (E) In the delivery address of the shipment , that the delivery address must not be affected , so you must here using a deep copy.
+
+
+        
+        """);
+            Console.WriteLine("\nPart 1 - Q03");
+
+            Console.WriteLine("""
+        (A)  static field ->  belongs to the class & it's shared between all object . ex count variablle increase every object instantiation.
+
+        (B)  static method -> it also  belong to the class , so you call it by class name you cann't use static method inside instance method.
+
+        (C) static constructor ->initialise static fields , it executed once when the type is initialized ..
+
+        (D) static class ->if you declare class static , you should declare it's member as static , a& it cann't be instantiated .
+
+ 
+        
+        """);
+            Console.WriteLine("\nPart 1 - Q04");
+
+            Console.WriteLine("""
+        (A)  Extension methods : if you want to create methods for several datatypes for ex: int , string ,doublle .
+
+        (B)  "this" keyword 
+
+        (C) Inside a static class as a static method.
+
+        (D)  No. It cannot directly access private members of the extended class.
+
+ 
+        
+        """);
+            Console.WriteLine("\nPart 1 - Q05");
+
+            Console.WriteLine("""
+        (A)  A Partial Class is a class that can be divided into multiple files using the partial keyword.
+
+        (B)  To organize code
+
+        (C) A Partial Method is a method that can be declared in one part of a partial class and implemented in another part.
+
+        (D)  the compiler removes the declaration and its calls.
+
+ 
+        
+        """);
+        }
+
     }
 }
