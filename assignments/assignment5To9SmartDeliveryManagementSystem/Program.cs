@@ -17,6 +17,7 @@ namespace assignment5_SmartDeliveryManagementSystem
                 Console.WriteLine("2- Run Assignment 6");
                 Console.WriteLine("3- Run Assignment 7");
                 Console.WriteLine("4- Run Assignment 8");
+                Console.WriteLine("5- Run Assignment 9");
                 Console.WriteLine("0- Exit");
                 Console.Write("Choose an option: ");
 
@@ -36,6 +37,9 @@ namespace assignment5_SmartDeliveryManagementSystem
                         break;
                     case "4":
                         RunAssignment8();
+                        break;
+                    case "5":
+                        RunAssignment9();
                         break;
 
                     case "0":
@@ -745,18 +749,18 @@ namespace assignment5_SmartDeliveryManagementSystem
 
         //========================ASSIGNMENT 9==============================
 
-        static void RunAssignmen9()
+        static void RunAssignment9()
         {
             Console.WriteLine("\n========== Assignment 9 ==========");
 
-            RunAssignment8Part9();
+            RunAssignment9Part1();
 
             // Part 2 
-            //RunAssignment8Part9();
+            RunAssignment9Part2();
         }
 
 
-        static void RunAssignment8Part9()
+        static void RunAssignment9Part1()
         {
             Console.WriteLine("\nPart 1 - Q01");
 
@@ -833,6 +837,107 @@ namespace assignment5_SmartDeliveryManagementSystem
         
         """);
         }
+        static void RunAssignment9Part2()
+        {
+            DeliveryUtilities.PrintSystemTitle("Smart Delivery Management System");
 
+            DeliveryUtilities.PrintSeparator();
+            Console.WriteLine("Creating Shipments...");
+
+            Shipment standard = new StandardShipment(
+                "SH001", "Standard", 3, 56m,
+                new DeliveryAddress("Cairo", "Marka", 54)
+            );
+
+            Shipment express = new ExpressShipment(
+                "SH002", "Express", 2, 70m,
+                new DeliveryAddress("Amman", "Swefieh", 10),700m
+            );
+
+            Shipment international = new InternationalShipment(
+                "SH003", "International", 8, 100m,
+                new DeliveryAddress("Giza", "Street 1", 20),80m ,"Italy"
+            );
+
+            Console.WriteLine("Total Shipments Created: " +
+                Shipment.GetTotalShipmentsCreated());
+
+
+            //object copying 
+            DeliveryUtilities.PrintSystemTitle("Object Copying");
+
+            Shipment assigned = standard;
+
+            Console.WriteLine("Original Shipment: " + standard.TrackingCode);
+            Console.WriteLine("Assigned Shipment: " + assigned.TrackingCode);
+
+            Console.WriteLine(
+                "Same Object: " + ReferenceEquals(standard, assigned)
+            );
+
+            //shallow copy 
+            Shipment shallowCopy = standard.ShallowCopy();
+
+            Console.WriteLine("\nShallow Copy");
+
+            Console.WriteLine("Original Address: " + standard.Destination.City);
+            Console.WriteLine("Copied Address: " + shallowCopy.Destination.City);
+
+            Console.WriteLine("Changing copied shipment address...");
+
+            shallowCopy.Destination.City = "GIZA";
+            Console.WriteLine("Original Address: " + standard.Destination.City);
+            Console.WriteLine("Copied Address: " + shallowCopy.Destination.City);
+
+            Console.WriteLine(
+                "Same Drelivery address: " + ReferenceEquals(standard.Destination, shallowCopy.Destination)
+            );
+
+
+            //shallow copy 
+            Shipment deepCopy = standard.DeepCopy();
+            Console.WriteLine("\nDeep Copy");
+
+            Console.WriteLine("Original Address: " + standard.Destination.City);
+            Console.WriteLine("Copied Address: " + deepCopy.Destination.City);
+
+            Console.WriteLine("Changing copied shipment address...");
+
+            deepCopy.Destination.City = "Alexandria ";
+            Console.WriteLine("Original Address: " + standard.Destination.City);
+            Console.WriteLine("Copied Address: " + deepCopy.Destination.City);
+
+            Console.WriteLine(
+                "Same Drelivery address: " + ReferenceEquals(standard.Destination, deepCopy.Destination)
+            );
+
+            //Extensions Methods
+            DeliveryUtilities.PrintSystemTitle("Extensions Methods");
+           Console.WriteLine( ShipmentExtensions.GetSummary(standard));
+           Console.WriteLine( ShipmentExtensions.GetSummary(express));
+           Console.WriteLine( ShipmentExtensions.GetSummary(international));
+           
+            Console.WriteLine($"{standard.TrackingCode } IS Delivered {ShipmentExtensions.IsDelivered(standard)}");
+            Console.WriteLine($"{express.TrackingCode } IS Delivered {ShipmentExtensions.IsDelivered(express)}");
+            Console.WriteLine($"{international.TrackingCode } IS Delivered {ShipmentExtensions.IsDelivered(international)}");
+
+            //tracking status(partial)
+            DeliveryUtilities.PrintSystemTitle("Tracking Status");
+
+            express.UpdateTrackingStatus("Out For Delivery");
+
+            DeliveryUtilities.PrintSystemTitle("Static Utilities");
+
+            DeliveryUtilities.PrintSystemTitle("Delivery center");
+            Console.WriteLine(
+                "Total Shipments Created : " +
+                Shipment.GetTotalShipmentsCreated()
+            );
+            DeliveryUtilities.PrintSystemTitle("Partial Method");
+
+            international.UpdateTrackingStatus("Delivered");
+
+            DeliveryUtilities.PrintSystemTitle("Assignment Completed");
+        }
     }
 }

@@ -59,7 +59,7 @@ namespace assignment5_SmartDeliveryManagementSystem.Shipments
         {
             DestinationCountry = destinationCountry;
             CustomsFee = customsFee;
-
+            UpdateTrackingStatus("Delivered");
         }
 
         public override void PrintShipment()
@@ -81,7 +81,7 @@ namespace assignment5_SmartDeliveryManagementSystem.Shipments
         {
 
 
-            return $"Shipment {TrackingCode} has been Delivered.";
+            return $"Shipment {TrackingCode} is {TrackingStatus}.";
         }
 
         public decimal CalculateInsurance()

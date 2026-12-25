@@ -31,7 +31,7 @@ namespace assignment5_SmartDeliveryManagementSystem.Shipments
 
         public ExpressShipment(string trackingCode, string description, double weight, decimal deliveryFee, DeliveryAddress destination ,decimal extraFee) : base(trackingCode, description, weight, deliveryFee, destination) {
             ExtraFee = extraFee;
-        
+            UpdateTrackingStatus("Out for Delivery");
         }
 
         public override void PrintShipment()
@@ -45,8 +45,8 @@ namespace assignment5_SmartDeliveryManagementSystem.Shipments
 
         public string GetTrackingStatus()
         {
- 
-            return $"Shipment {TrackingCode} is Out of Delivery .";
+
+            return $"Shipment {TrackingCode} is {TrackingStatus}.";
         }
 
         public decimal CalculateInsurance()

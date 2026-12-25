@@ -8,7 +8,10 @@ namespace assignment5_SmartDeliveryManagementSystem.Shipments
     internal class StandardShipment:Shipment, ITrackable,IInsurable
     {
 
-        public StandardShipment(string trackingCode, string description, double weight, decimal deliveryFee, DeliveryAddress destination) : base(trackingCode, description, weight,deliveryFee ,destination)  {  }
+        public StandardShipment(string trackingCode, string description, double weight, decimal deliveryFee, DeliveryAddress destination) : base(trackingCode, description, weight,deliveryFee ,destination)  {
+
+            UpdateTrackingStatus("Ready");
+        }
 
         public override decimal EstimatedCost => DeliveryFee + ((decimal)Weight * 5);
 
@@ -19,7 +22,7 @@ namespace assignment5_SmartDeliveryManagementSystem.Shipments
 
         public string GetTrackingStatus()
         {
-            return $"Shipment {TrackingCode} is Ready.";
+            return $"Shipment {TrackingCode} is {TrackingStatus}.";
         }
 
         public override void PrintShipment()
